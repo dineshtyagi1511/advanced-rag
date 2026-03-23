@@ -1,0 +1,28 @@
+[project]
+name = "advanced-rag-tutorials"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "deepeval>=3.9.2",
+    "faiss-cpu>=1.13.2",
+    "jupyter>=1.1.1",
+    "langchain>=1.2.13",
+    "langchain-aws>=1.4.1",
+    "langchain-cohere>=0.5.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.20",
+    "langchain-openai>=1.1.11",
+    "langchain-text-splitters>=1.1.1",
+    "numpy>=2.4.3",
+    "openai>=2.29.0",
+    "pydantic>=2.12.5",
+    "pymupdf>=1.27.2.2",
+    "pypdf>=6.9.1",
+    "python-dotenv>=1.2.2",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.3.0",
+    "tqdm>=4.67.3",
+]
